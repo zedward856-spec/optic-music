@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Slim one-row music card. Every name here is mapped onto SystemUI's own in xml/overlays.xml. -->
+<ConstraintSet xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- background + effect layers fill the card; the cover art is kept faint (0.12) so the card reads as clear glass;
+         the ripple/noise/loading layers are hidden (SystemUI paints them solid when a track has no art) -->
+    <Constraint android:id="@id/album_art" android:alpha="0.12" android:layout_width="match_parent"
+        android:layout_height="@dimen/qs_media_session_height_expanded"
+        app:layout_constraintTop_toTopOf="0" app:layout_constraintBottom_toBottomOf="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintEnd_toEndOf="0"/>
+    <Constraint android:id="@id/touch_ripple_view" android:alpha="0" android:layout_width="match_parent"
+        android:layout_height="@dimen/qs_media_session_height_expanded"
+        app:layout_constraintTop_toTopOf="@id/album_art" app:layout_constraintBottom_toBottomOf="@id/album_art"
+        app:layout_constraintStart_toStartOf="@id/album_art" app:layout_constraintEnd_toEndOf="@id/album_art"/>
+    <Constraint android:id="@id/turbulence_noise_view" android:alpha="0" android:layout_width="match_parent"
+        android:layout_height="@dimen/qs_media_session_height_expanded"
+        app:layout_constraintTop_toTopOf="@id/album_art" app:layout_constraintBottom_toBottomOf="@id/album_art"
+        app:layout_constraintStart_toStartOf="@id/album_art" app:layout_constraintEnd_toEndOf="@id/album_art"/>
+    <Constraint android:id="@id/loading_effect_view" android:alpha="0" android:layout_width="match_parent"
+        android:layout_height="@dimen/qs_media_session_height_expanded"
+        app:layout_constraintTop_toTopOf="@id/album_art" app:layout_constraintBottom_toBottomOf="@id/album_art"
+        app:layout_constraintStart_toStartOf="@id/album_art" app:layout_constraintEnd_toEndOf="@id/album_art"/>
+
+    <!-- the glass frame the eye sees is SystemUI's card frame, ~21dp taller at the top than the constraint
+         area: a 6dp bottom margin centres the row in it (measured on screen) -->
+    <!-- app icon, left -->
+    <Constraint android:id="@id/icon" android:layout_width="24dp" android:layout_marginBottom="6dp" android:layout_height="24dp"
+        android:layout_marginStart="20dp"
+        app:layout_constraintStart_toStartOf="0"
+        app:layout_constraintTop_toTopOf="@id/album_art" app:layout_constraintBottom_toBottomOf="@id/album_art"/>
+
+    <!-- title over artist, between the icon and the buttons -->
+    <Constraint android:id="@id/header_title" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginStart="14dp" android:layout_marginEnd="8dp"
+        app:layout_constrainedWidth="true" app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@id/icon"
+        app:layout_constraintEnd_toStartOf="@id/actionPrev"
+        app:layout_constraintTop_toTopOf="@id/album_art"
+        app:layout_constraintBottom_toTopOf="@id/header_artist"
+        app:layout_constraintVertical_chainStyle="2"/>
+    <Constraint android:id="@id/media_explicit_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintStart_toStartOf="@id/header_title"
+        app:layout_constraintTop_toTopOf="@id/header_artist"
+        app:layout_constraintBottom_toBottomOf="@id/header_artist"/>
+    <Constraint android:id="@id/header_artist" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp" android:layout_marginBottom="6dp"
+        app:layout_constrainedWidth="true" app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@id/media_explicit_indicator"
+        app:layout_constraintEnd_toStartOf="@id/actionPrev"
+        app:layout_constraintTop_toBottomOf="@id/header_title"
+        app:layout_constraintBottom_toBottomOf="@id/album_art"/>
+
+    <!-- prev / play / next on the right, centred -->
+    <Constraint android:id="@id/actionNext" android:layout_width="48dp" android:layout_marginBottom="6dp" android:layout_height="48dp"
+        android:layout_marginEnd="14dp"
+        app:layout_constraintEnd_toEndOf="0"
+        app:layout_constraintTop_toTopOf="@id/album_art" app:layout_constraintBottom_toBottomOf="@id/album_art"/>
+    <Constraint android:id="@id/actionPlayPause" android:layout_width="48dp" android:layout_marginBottom="6dp" android:layout_height="48dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/actionNext"
+        app:layout_constraintTop_toTopOf="@id/album_art" app:layout_constraintBottom_toBottomOf="@id/album_art"/>
+    <Constraint android:id="@id/actionPrev" android:layout_width="48dp" android:layout_marginBottom="6dp" android:layout_height="48dp"
+        android:layout_marginEnd="4dp"
+        app:layout_constraintEnd_toStartOf="@id/actionPlayPause"
+        app:layout_constraintTop_toTopOf="@id/album_art" app:layout_constraintBottom_toBottomOf="@id/album_art"/>
+
+    <!-- not on the slim card: seek bar + times, output chip, extra buttons (1dp, see-through, in a corner) -->
+    <Constraint android:id="@id/media_progress_bar" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+    <Constraint android:id="@id/media_scrubbing_elapsed_time" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+    <Constraint android:id="@id/media_scrubbing_total_time" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+    <Constraint android:id="@id/media_seamless" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+    <Constraint android:id="@id/action0" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+    <Constraint android:id="@id/action1" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+    <Constraint android:id="@id/action2" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+    <Constraint android:id="@id/action3" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+    <Constraint android:id="@id/action4" android:layout_width="1dp" android:layout_height="1dp" android:alpha="0"
+        app:layout_constraintStart_toStartOf="0" app:layout_constraintBottom_toBottomOf="0"/>
+</ConstraintSet>

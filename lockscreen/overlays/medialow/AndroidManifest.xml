@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.zedward.kg.medialow" android:versionCode="1" android:versionName="1">
+    <!-- Lock screen: notifications + music card start 330dp under the clock (clear of the wallpaper's face). Mutable: cmd overlay enable|disable com.zedward.kg.medialow -->
+    <overlay android:targetPackage="com.android.systemui" android:isStatic="false" android:priority="999"/>
+    <application android:hasCode="false" android:label="KG media low"/>
+</manifest>

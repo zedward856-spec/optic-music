@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.zedward.kg.mediacompact" android:versionCode="11" android:versionName="11">
+    <!-- Clear glass music card (faint art), one slim Samsung-style row (88dp): title/artist + prev/play/next, no seek bar, chip or custom buttons.
+         Mutable: cmd overlay enable|disable com.zedward.kg.mediacompact -->
+    <overlay android:resourcesMap="@xml/overlays" android:targetPackage="com.android.systemui" android:isStatic="false" android:priority="999"/>
+    <application android:hasCode="false" android:label="KG media compact"/>
+</manifest>

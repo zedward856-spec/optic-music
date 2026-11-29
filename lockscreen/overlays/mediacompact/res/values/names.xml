@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SystemUI's names used by the slim card. Mapped onto SystemUI's own in xml/overlays.xml -->
+<resources>
+  <attr name="layout_constrainedWidth" format="boolean"/>
+  <attr name="layout_constraintBottom_toBottomOf" format="reference|integer"/>
+  <attr name="layout_constraintBottom_toTopOf" format="reference|integer"/>
+  <attr name="layout_constraintEnd_toEndOf" format="reference|integer"/>
+  <attr name="layout_constraintEnd_toStartOf" format="reference|integer"/>
+  <attr name="layout_constraintHorizontal_bias" format="float"/>
+  <attr name="layout_constraintStart_toEndOf" format="reference|integer"/>
+  <attr name="layout_constraintStart_toStartOf" format="reference|integer"/>
+  <attr name="layout_constraintTop_toBottomOf" format="reference|integer"/>
+  <attr name="layout_constraintTop_toTopOf" format="reference|integer"/>
+  <attr name="layout_constraintVertical_chainStyle" format="integer"/>
+  <item type="id" name="action0"/>
+  <item type="id" name="action1"/>
+  <item type="id" name="action2"/>
+  <item type="id" name="action3"/>
+  <item type="id" name="action4"/>
+  <item type="id" name="actionNext"/>
+  <item type="id" name="actionPlayPause"/>
+  <item type="id" name="actionPrev"/>
+  <item type="id" name="album_art"/>
+  <item type="id" name="header_artist"/>
+  <item type="id" name="header_title"/>
+  <item type="id" name="icon"/>
+  <item type="id" name="loading_effect_view"/>
+  <item type="id" name="media_explicit_indicator"/>
+  <item type="id" name="media_progress_bar"/>
+  <item type="id" name="media_scrubbing_elapsed_time"/>
+  <item type="id" name="media_scrubbing_total_time"/>
+  <item type="id" name="media_seamless"/>
+  <item type="id" name="touch_ripple_view"/>
+  <item type="id" name="turbulence_noise_view"/>
+  
+  <dimen name="qs_media_session_height_expanded">88dp</dimen>
+</resources>

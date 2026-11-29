@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Explicit map: only with it are the overlay's own references (ids, attrs) rewritten to SystemUI's -->
+<overlay>
+  <item target="attr/layout_constrainedWidth" value="@attr/layout_constrainedWidth"/>
+  <item target="attr/layout_constraintBottom_toBottomOf" value="@attr/layout_constraintBottom_toBottomOf"/>
+  <item target="attr/layout_constraintBottom_toTopOf" value="@attr/layout_constraintBottom_toTopOf"/>
+  <item target="attr/layout_constraintEnd_toEndOf" value="@attr/layout_constraintEnd_toEndOf"/>
+  <item target="attr/layout_constraintEnd_toStartOf" value="@attr/layout_constraintEnd_toStartOf"/>
+  <item target="attr/layout_constraintHorizontal_bias" value="@attr/layout_constraintHorizontal_bias"/>
+  <item target="attr/layout_constraintStart_toEndOf" value="@attr/layout_constraintStart_toEndOf"/>
+  <item target="attr/layout_constraintStart_toStartOf" value="@attr/layout_constraintStart_toStartOf"/>
+  <item target="attr/layout_constraintTop_toBottomOf" value="@attr/layout_constraintTop_toBottomOf"/>
+  <item target="attr/layout_constraintTop_toTopOf" value="@attr/layout_constraintTop_toTopOf"/>
+  <item target="attr/layout_constraintVertical_chainStyle" value="@attr/layout_constraintVertical_chainStyle"/>
+  <item target="id/action0" value="@id/action0"/>
+  <item target="id/action1" value="@id/action1"/>
+  <item target="id/action2" value="@id/action2"/>
+  <item target="id/action3" value="@id/action3"/>
+  <item target="id/action4" value="@id/action4"/>
+  <item target="id/actionNext" value="@id/actionNext"/>
+  <item target="id/actionPlayPause" value="@id/actionPlayPause"/>
+  <item target="id/actionPrev" value="@id/actionPrev"/>
+  <item target="id/album_art" value="@id/album_art"/>
+  <item target="id/header_artist" value="@id/header_artist"/>
+  <item target="id/header_title" value="@id/header_title"/>
+  <item target="id/icon" value="@id/icon"/>
+  <item target="id/loading_effect_view" value="@id/loading_effect_view"/>
+  <item target="id/media_explicit_indicator" value="@id/media_explicit_indicator"/>
+  <item target="id/media_progress_bar" value="@id/media_progress_bar"/>
+  <item target="id/media_scrubbing_elapsed_time" value="@id/media_scrubbing_elapsed_time"/>
+  <item target="id/media_scrubbing_total_time" value="@id/media_scrubbing_total_time"/>
+  <item target="id/media_seamless" value="@id/media_seamless"/>
+  <item target="id/touch_ripple_view" value="@id/touch_ripple_view"/>
+  <item target="id/turbulence_noise_view" value="@id/turbulence_noise_view"/>
+  <item target="dimen/qs_media_session_height_expanded" value="@dimen/qs_media_session_height_expanded"/>
+  <item target="xml/media_session_expanded" value="@xml/media_session_expanded"/>
+  <item target="drawable/qs_media_outline_layout_bg" value="@drawable/qs_media_outline_layout_bg"/>
+</overlay>

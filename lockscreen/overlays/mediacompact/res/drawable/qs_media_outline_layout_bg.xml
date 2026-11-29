@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clear glass card. SystemUI uses this background for the card frame AND three effect layers of
+     different heights, so any fill or rim here shows as doubled outlines: keep it fully clear. The glass
+     itself is the cover art at 12% (album_art alpha in media_session_expanded.xml). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#07FFFFFF"/>
+    <corners android:radius="28dp"/>
+</shape>

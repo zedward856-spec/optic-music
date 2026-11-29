@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="keyguard_clock_top_margin">270dp</dimen>
+    <dimen name="keyguard_status_view_bottom_margin">46dp</dimen>
+    <!-- lock screen stays on 30 s without a touch before the screen sleeps (stock 10 s) -->
+    <integer name="config_lockScreenDisplayTimeout">30000</integer>
+</resources>

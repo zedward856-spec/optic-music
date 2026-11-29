@@ -1,0 +1,10 @@
+build/
+lockscreen/build/
+lockscreen/out/
+lockscreen/old/
+*.idsig
+# private: signing key, screenshots of the personal library
+debug.keystore
+*.keystore
+*.jks
+screenshots/
